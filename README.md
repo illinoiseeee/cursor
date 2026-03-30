@@ -5,7 +5,6 @@ This repository is currently a **Cursor workspace configuration repo**. The prim
 ## What’s inside
 
 - **`.cursor/`**: Cursor/ECC configuration (agents, skills, rules, hooks, scripts)
-- **`.git/`**: Git metadata
 
 ## Getting started
 
